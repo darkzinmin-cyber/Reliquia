@@ -1,0 +1,14 @@
+name: Reliquias
+version: 1.0.0
+main: com.reliquias.ReliquiasPlugin
+api-version: '26.3'
+description: Relíquias customizadas (item + dados no PDC)
+commands:
+  reliquia:
+    description: Gerencia as relíquias
+    aliases: [reliquias]
+    usage: /reliquia [menu|lista|dar <id> [jogador]]
+permissions:
+  reliquias.admin:
+    description: Dar relíquias
+    default: op
